@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables (Secrets)
+.env
+
+# Logs
+logs/
+
+# Docker volumes
+postgres_data/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Virtual Environment
+venv/
+.venv/
